@@ -1,0 +1,1488 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7eaf7">
+  <title>KALIMAT 2.1 ♡ | كلماتك بطريقتك (بسيط)</title>
+  <!-- Google Fonts for Lush Arabic Editorial Poetry & Modern UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&family=Outfit:wght@500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #3c2649;
+      --ink-soft: #5f476e;
+      --muted: #846f91;
+      --accent: #91529e;
+      --accent-deep: #6f387c;
+      --accent-glow: rgba(145, 82, 158, 0.22);
+      --rose: #f6cfe4;
+      --lilac: #dfd2fb;
+      --peach: #ffe3d3;
+      --glass-bg: rgba(255, 253, 255, 0.78);
+      --glass-strong: rgba(255, 255, 255, 0.92);
+      --glass-border: rgba(255, 255, 255, 0.85);
+      --line: rgba(185, 146, 196, 0.28);
+      --shadow-sm: 0 4px 14px rgba(102, 65, 114, 0.06);
+      --shadow-md: 0 14px 36px rgba(102, 65, 114, 0.11), 0 2px 8px rgba(102, 65, 114, 0.04);
+      --shadow-lg: 0 24px 54px rgba(82, 48, 94, 0.18);
+      --font-ui: "Tajawal", "Cairo", -apple-system, BlinkMacSystemFont, "Geeza Pro", sans-serif;
+      --font-latin: "Outfit", system-ui, -apple-system, sans-serif;
+      --font-poetic: "Amiri", "Geeza Pro", "Noto Naskh Arabic", serif;
+      --font-modern: "Cairo", "Tajawal", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: var(--font-ui);
+      background-color: #fbf3f9;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(248, 206, 232, 0.75) 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(217, 201, 255, 0.75) 0%, transparent 45%),
+        radial-gradient(circle at 75% 65%, rgba(255, 224, 204, 0.65) 0%, transparent 48%),
+        radial-gradient(circle at 20% 85%, rgba(235, 214, 252, 0.7) 0%, transparent 46%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Subtle Ambient Floating Orbs */
+    .ambient-orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(65px);
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.55;
+      animation: floatOrb 14s ease-in-out infinite alternate;
+    }
+    .orb-1 {
+      width: 280px;
+      height: 280px;
+      background: #f5bfe0;
+      top: -60px;
+      right: -60px;
+    }
+    .orb-2 {
+      width: 320px;
+      height: 320px;
+      background: #cfc0fa;
+      bottom: 8%;
+      left: -80px;
+      animation-delay: -5s;
+    }
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(18px, 24px) scale(1.08); }
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 28px 16px 84px;
+    }
+
+    /* Editorial Hero Header */
+    .hero {
+      text-align: center;
+      padding: 14px 10px 26px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 18px;
+      border-radius: 999px;
+      background: var(--glass-strong);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-sm);
+      font-family: var(--font-latin);
+      font-size: 0.84rem;
+      letter-spacing: 2.2px;
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .brand-pill span.ar-tag {
+      font-family: var(--font-ui);
+      letter-spacing: 0;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+
+    .hero h1 {
+      font-family: var(--font-cairo, "Cairo"), var(--font-ui);
+      font-size: clamp(2rem, 6vw, 2.65rem);
+      font-weight: 800;
+      margin: 16px 0 8px;
+      line-height: 1.25;
+      background: linear-gradient(135deg, #4b285c 0%, #934c9e 55%, #b8688b 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.01em;
+    }
+
+    .hero .subtitle-ar {
+      color: var(--ink-soft);
+      font-size: 1.08rem;
+      font-weight: 500;
+      margin: 4px 0 6px;
+    }
+
+    .hero .subtitle-en {
+      font-family: var(--font-latin);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 2.4px;
+      color: var(--muted);
+      margin: 0;
+      text-transform: uppercase;
+    }
+
+    /* Glassmorphic Panel Cards */
+    .panel {
+      background: var(--glass-bg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-border);
+      border-radius: 30px;
+      padding: 24px 22px;
+      margin: 18px 0;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .step {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-latin);
+      font-weight: 800;
+      font-size: 0.72rem;
+      letter-spacing: 1.8px;
+      color: var(--accent);
+      background: rgba(145, 82, 158, 0.1);
+      border: 1px solid rgba(145, 82, 158, 0.18);
+      padding: 5px 12px;
+      border-radius: 999px;
+      direction: ltr;
+    }
+
+    h2 {
+      font-family: var(--font-cairo, "Cairo"), var(--font-ui);
+      font-size: 1.42rem;
+      font-weight: 800;
+      margin: 10px 0 6px;
+      color: var(--ink);
+    }
+
+    .hint {
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.75;
+      margin: 4px 0 14px;
+    }
+
+    .label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+      margin: 16px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Emotion Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 11px;
+    }
+
+    @media (min-width: 540px) {
+      #emotions.grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    /* Interactive Chips, Buttons, Choices & Lines */
+    .chip, .btn, .choice, .line {
+      font-family: inherit;
+      cursor: pointer;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.85);
+      transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+    }
+
+    .chip:hover, .btn:hover, .choice:hover, .line:hover {
+      transform: translateY(-2px);
+      background: #ffffff;
+      border-color: rgba(145, 82, 158, 0.45);
+      box-shadow: 0 8px 20px rgba(124, 74, 138, 0.12);
+    }
+
+    .chip:active, .btn:active, .choice:active, .line:active {
+      transform: scale(0.97);
+    }
+
+    /* Emotion Tiles */
+    #emotions .chip {
+      min-height: 84px;
+      padding: 14px 10px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(252,244,251,0.85));
+    }
+
+    .emoji {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 14px;
+      background: rgba(145, 82, 158, 0.09);
+      color: var(--accent);
+      font-size: 1.35rem;
+      transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+    }
+
+    #emotions .chip:hover .emoji {
+      transform: scale(1.1) rotate(-4deg);
+    }
+
+    .chip.on {
+      background: linear-gradient(145deg, #f3e4fc 0%, #fae3f1 100%) !important;
+      border: 2px solid var(--accent) !important;
+      box-shadow: 0 8px 22px var(--accent-glow), inset 0 1px 0 rgba(255,255,255,0.9) !important;
+      color: var(--accent-deep);
+    }
+
+    #emotions .chip.on .emoji {
+      background: var(--accent);
+      color: #ffffff;
+      transform: scale(1.06);
+      box-shadow: 0 4px 12px rgba(145, 82, 158, 0.35);
+    }
+
+    /* Moods & Theme Swatches */
+    .moods, .styles, .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 12px 0;
+    }
+
+    .moods .chip {
+      min-height: 0;
+      padding: 11px 15px;
+      font-size: 0.94rem;
+      font-weight: 700;
+      flex: 1 1 calc(50% - 9px);
+      border-radius: 16px;
+    }
+
+    @media (min-width: 500px) {
+      .moods .chip {
+        flex: 1;
+      }
+    }
+
+    .styles .chip {
+      min-height: 0;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      flex: 1 1 calc(33.33% - 9px);
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+
+    .theme-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(76, 53, 88, 0.25);
+      flex-shrink: 0;
+      display: inline-block;
+    }
+
+    /* Buttons */
+    .btn {
+      background: rgba(255, 255, 255, 0.94);
+      font-weight: 700;
+      font-size: 0.96rem;
+      padding: 14px 18px;
+      min-width: 0;
+      border-radius: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn.primary {
+      background: linear-gradient(135deg, #9553a1 0%, #713b82 100%);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 10px 24px rgba(125, 65, 140, 0.32);
+    }
+
+    .btn.primary:hover {
+      background: linear-gradient(135deg, #a15cae 0%, #7b418e 100%);
+      box-shadow: 0 14px 28px rgba(125, 65, 140, 0.4);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      pointer-events: none;
+    }
+
+    .controls {
+      margin-top: 16px;
+    }
+
+    .controls .btn {
+      flex: 1 1 auto;
+    }
+
+    /* Poem Lines Editor (Step 2) */
+    .line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+      text-align: right;
+      margin: 10px 0;
+      padding: 14px 16px;
+      background: rgba(255, 255, 255, 0.76);
+      line-height: 1.85;
+      font-size: 1.06rem;
+      font-weight: 600;
+      border-radius: 18px;
+    }
+
+    .line-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      border-radius: 10px;
+      background: rgba(145, 82, 158, 0.1);
+      color: var(--accent);
+      font-family: var(--font-latin);
+      font-size: 0.82rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .line-text {
+      flex: 1;
+    }
+
+    .line-edit-hint {
+      font-size: 0.78rem;
+      color: var(--muted);
+      opacity: 0.75;
+      flex-shrink: 0;
+    }
+
+    .line.active {
+      border: 2px solid var(--accent);
+      background: linear-gradient(135deg, #fbf4ff 0%, #fff4fa 100%);
+      box-shadow: 0 8px 22px rgba(145, 82, 158, 0.14);
+    }
+
+    .line.active .line-badge {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    /* Alternative Verse Choices */
+    .choice {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      text-align: right;
+      margin: 9px 0;
+      padding: 13px 16px;
+      line-height: 1.8;
+      font-size: 1.02rem;
+      font-weight: 500;
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 18px;
+    }
+
+    .choice-text {
+      flex: 1;
+    }
+
+    .choice small {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--accent);
+      background: rgba(145, 82, 158, 0.09);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Custom Line Input */
+    .edit {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 18px;
+      border: 1.5px solid rgba(185, 146, 196, 0.42);
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--ink);
+      resize: vertical;
+      font-family: var(--font-poetic);
+      font-size: 1.2rem;
+      line-height: 1.85;
+      min-height: 86px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .edit:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(145, 82, 158, 0.14);
+    }
+
+    /* Title Controls & Select Dropdowns */
+    .title-controls {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: end;
+      gap: 12px;
+      margin: 14px 0;
+    }
+
+    .title-controls input[type="text"] {
+      width: 100%;
+      min-width: 0;
+      margin-top: 6px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1.5px solid rgba(185, 146, 196, 0.4);
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--ink);
+      font: inherit;
+      font-weight: 600;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .title-controls input[type="text"]:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(145, 82, 158, 0.14);
+    }
+
+    .title-controls label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+
+    .title-controls .toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 14px;
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    input[type="checkbox"] {
+      accent-color: var(--accent);
+      width: 17px;
+      height: 17px;
+      cursor: pointer;
+    }
+
+    select {
+      border: 1.5px solid rgba(185, 146, 196, 0.4);
+      border-radius: 14px;
+      padding: 12px 14px;
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--ink);
+      font: inherit;
+      font-weight: 600;
+      width: 100%;
+      cursor: pointer;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    select:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(145, 82, 158, 0.14);
+    }
+
+    .diacritics-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 10px 14px;
+      margin: 12px 0 16px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.65);
+      border: 1px solid var(--line);
+    }
+
+    .diacritics-bar label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      font-weight: 700;
+      color: var(--ink-soft);
+      cursor: pointer;
+    }
+
+    /* Poetry Card Live Studio Preview */
+    .card-stage {
+      padding: 12px;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.48);
+      border: 1px dashed rgba(145, 82, 158, 0.28);
+      margin: 14px 0;
+    }
+
+    .paper {
+      position: relative;
+      aspect-ratio: 4/5;
+      max-width: 440px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      text-align: center;
+      padding: 14% 10%;
+      border-radius: 26px;
+      background: linear-gradient(155deg, #f5e7ff, #e4cffa);
+      color: #4c3558;
+      box-shadow: var(--shadow-lg);
+      transition: background 0.4s ease, color 0.4s ease, aspect-ratio 0.35s ease;
+    }
+
+    /* Delicate Inner Frame + Subtle Corner Flourish */
+    .paper::before {
+      content: "";
+      position: absolute;
+      inset: 4.2%;
+      border: 1.5px solid currentColor;
+      opacity: 0.26;
+      border-radius: 20px;
+      pointer-events: none;
+    }
+
+    .paper::after {
+      content: "";
+      position: absolute;
+      inset: 5.6%;
+      border: 1px solid currentColor;
+      opacity: 0.12;
+      border-radius: 16px;
+      pointer-events: none;
+    }
+
+    .paper h3 {
+      font-family: var(--font-poetic);
+      font-size: clamp(1.35rem, 4.5vw, 1.75rem);
+      font-weight: 700;
+      margin: 0 0 34px;
+      z-index: 1;
+      letter-spacing: 0.01em;
+    }
+
+    .paper h3.is-hidden {
+      display: none;
+    }
+
+    .verse {
+      font-size: clamp(1.2rem, 4.4vw, 1.75rem);
+      line-height: 2.2;
+      overflow-wrap: anywhere;
+      z-index: 1;
+      width: 100%;
+      unicode-bidi: plaintext;
+    }
+
+    .verse > div {
+      margin: 6px 0;
+    }
+
+    .foot {
+      position: absolute;
+      bottom: 6.5%;
+      font-family: var(--font-latin);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      opacity: 0.62;
+      z-index: 1;
+    }
+
+    /* Card Themes */
+    .paper.peach {
+      background: linear-gradient(155deg, #ffeadb 0%, #ffc2d4 100%);
+      color: #6d3b56;
+    }
+    .paper.pink {
+      background: linear-gradient(155deg, #ffeaf3 0%, #f6bad8 100%);
+      color: #613756;
+    }
+    .paper.night {
+      background: linear-gradient(160deg, #3a325c 0%, #151936 100%);
+      color: #f9e8ec;
+    }
+    .paper.paperstyle {
+      background: linear-gradient(150deg, #fff8eb 0%, #ebd4aa 100%);
+      color: #5e4026;
+    }
+    .paper.minimal {
+      background: linear-gradient(180deg, #ffffff 0%, #faf8fa 100%);
+      color: #342d38;
+    }
+    .paper.lavender {
+      background: linear-gradient(155deg, #f6e9ff 0%, #dac7fa 100%);
+      color: #493156;
+    }
+
+    .paper.story {
+      aspect-ratio: 9/16;
+      max-width: 380px;
+    }
+
+    .paper.modern .verse {
+      font-family: var(--font-modern);
+      font-weight: 600;
+      line-height: 2.05;
+    }
+
+    .paper.classic .verse {
+      font-family: var(--font-poetic);
+      font-weight: 400;
+    }
+
+    .paper.large .verse {
+      font-size: clamp(1.35rem, 4.9vw, 1.95rem);
+    }
+
+    /* Notes & Status Toast */
+    .note {
+      font-size: 0.83rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin: 8px 0 0;
+    }
+
+    #coherenceNote {
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: rgba(145, 82, 158, 0.07);
+      color: var(--ink-soft);
+      font-weight: 600;
+      margin-top: 12px;
+    }
+
+    #status:not(:empty) {
+      padding: 10px 16px;
+      border-radius: 14px;
+      background: rgba(145, 82, 158, 0.12);
+      color: var(--accent-deep);
+      font-weight: 700;
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    .preview {
+      width: 100%;
+      max-width: 420px;
+      display: block;
+      margin: 14px auto 0;
+      border-radius: 22px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid #fff;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Collaborator Review Panel */
+    details.panel summary {
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--ink-soft);
+      padding: 4px 2px;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    details.panel summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.panel summary::after {
+      content: "⌄";
+      font-size: 1.2rem;
+      transition: transform 0.2s ease;
+    }
+
+    details.panel[open] summary::after {
+      transform: rotate(180deg);
+    }
+
+    button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 420px) {
+      .panel {
+        padding: 18px 15px;
+        border-radius: 24px;
+      }
+      #emotions .chip {
+        min-height: 76px;
+        font-size: 0.98rem;
+      }
+      .btn {
+        padding: 12px 12px;
+        font-size: 0.92rem;
+      }
+      .styles .chip {
+        flex: 1 1 calc(50% - 9px);
+      }
+    }
+
+    @media print {
+      .noprint, .ambient-orb {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+      }
+      .panel {
+        border: 0;
+        box-shadow: none;
+        background: transparent;
+      }
+      .paper {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ambient-orb orb-2" aria-hidden="true"></div>
+
+  <main>
+    <header class="hero">
+      <div class="brand-pill">
+        <span>KALIMAT 2.1 ♡</span>
+        <span class="ar-tag">كلمات</span>
+      </div>
+      <h1>خلّي شعورك قصيدة ✨</h1>
+      <p class="subtitle-ar">كلماتك، بطريقتك.</p>
+      <p class="subtitle-en">YOUR FEELINGS, YOUR WORDS</p>
+    </header>
+
+    <!-- STEP 1: FEEL -->
+    <section class="panel noprint" id="step1">
+      <div class="panel-header">
+        <span class="step">01 · FEEL</span>
+      </div>
+      <h2>كيف تشعر اليوم؟</h2>
+      <div id="emotions" class="grid"></div>
+      <div class="label">اختَر أسلوبك</div>
+      <div id="moods" class="moods"></div>
+      <div class="controls">
+        <button class="btn primary" id="create">✨ اصنع قصيدتي</button>
+        <button class="btn" id="reset">↻ ابدأ من جديد</button>
+      </div>
+    </section>
+
+    <!-- STEP 2: CREATE -->
+    <section class="panel noprint" id="step2">
+      <div class="panel-header">
+        <span class="step">02 · CREATE</span>
+      </div>
+      <h2>خلّها تشبهك ♡</h2>
+      <p class="hint">المس أي سطر لتغييره. يمكنك تعديل الكلمات بنفسك.</p>
+      <div id="lines"></div>
+      <div class="controls">
+        <button class="btn" id="near">♡ قريب من إحساسك</button>
+        <button class="btn" id="surprise">✦ شيء غير متوقع</button>
+      </div>
+      <div id="choices"></div>
+      <p class="note" id="coherenceNote" aria-live="polite"></p>
+      <div class="label">اكتب سطرك بطريقتك</div>
+      <textarea id="custom" class="edit" dir="rtl" placeholder="اكتب هنا..."></textarea>
+      <div class="controls">
+        <button id="apply" class="btn">استخدم كلماتي</button>
+        <button id="next" class="btn primary">شوف بطاقتك ←</button>
+      </div>
+    </section>
+
+    <!-- STEP 3: SHARE -->
+    <section class="panel" id="step3">
+      <div class="panel-header noprint">
+        <span class="step">03 · SHARE</span>
+      </div>
+      <h2 class="noprint">قصيدتك، على ذوقك 💗</h2>
+      <div class="styles noprint" id="themes"></div>
+
+      <div class="title-controls noprint">
+        <label>عنوان البطاقة
+          <input id="cardTitle" type="text" dir="rtl" maxlength="60" value="كلماتي ♡" placeholder="اكتب عنوانك...">
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="showTitle" checked> إظهار العنوان
+        </label>
+      </div>
+
+      <div class="grid noprint" style="margin:10px 0">
+        <div>
+          <div class="label" style="margin-top:4px">مقاس الصورة</div>
+          <select id="ratio">
+            <option value="story">ستوري 9:16</option>
+            <option value="post">منشور 4:5</option>
+          </select>
+        </div>
+        <div>
+          <div class="label" style="margin-top:4px">شكل الخط</div>
+          <select id="font">
+            <option value="classic">ناعم وكلاسيكي</option>
+            <option value="modern">بسيط وعصري</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="diacritics-bar noprint">
+        <label>
+          <input id="diacritics" type="checkbox"> إظهار التشكيل المتاح
+        </label>
+        <span class="note" style="margin:0">التشكيل جزئي، وليس ضبطًا نحويًا كاملًا.</span>
+      </div>
+
+      <div class="card-stage">
+        <div class="paper lavender story classic" id="card">
+          <h3 id="cardHeading">كلماتي ♡</h3>
+          <div class="verse" id="poem"></div>
+          <div class="foot">✦ KALIMAT ✦</div>
+        </div>
+      </div>
+
+      <div class="controls noprint">
+        <button class="btn primary" id="imageBtn">🖼️ جهّز الصورة</button>
+        <button class="btn" id="copy">نسخ القصيدة</button>
+        <button class="btn" id="share">مشاركة</button>
+      </div>
+      <p class="note noprint" id="status" aria-live="polite"></p>
+      <img class="preview noprint hidden" id="preview" alt="بطاقة قصيدتك">
+      <div class="controls noprint hidden" id="downloads">
+        <button class="btn primary" id="save">حفظ PNG</button>
+        <button class="btn" id="shareImage">مشاركة الصورة</button>
+      </div>
+    </section>
+
+    <details class="panel noprint" id="reviewPanel">
+      <summary>✍️ مراجعة لغوية · للمتعاونين</summary>
+      <p class="hint">صدّر القصيدة مع معلومات الأسلوب لمراجعتها من متحدثين بالعربية. لا تُرسل أي بيانات تلقائيًا.</p>
+      <div class="controls">
+        <button class="btn" id="exportReview">نسخ نص للمراجعة</button>
+      </div>
+    </details>
+  </main>
+
+  <script>
+    const DATA = [
+      {"id": "love-0-0", "emotion": "love", "mood": 0, "slot": 0, "ar": "حين تبتسم، يصبح العالم أخف"},
+      {"id": "love-0-1", "emotion": "love", "mood": 0, "slot": 1, "ar": "أخبئ صوتك في زاوية دافئة من قلبي"},
+      {"id": "love-0-2", "emotion": "love", "mood": 0, "slot": 2, "ar": "ومعك تبدو الأيام أقرب إلى الضوء"},
+      {"id": "love-1-0", "emotion": "love", "mood": 1, "slot": 0, "ar": "أنت التفاصيل التي أحبها"},
+      {"id": "love-1-1", "emotion": "love", "mood": 1, "slot": 1, "ar": "قربك يكفيني"},
+      {"id": "love-1-2", "emotion": "love", "mood": 1, "slot": 2, "ar": "والباقي مجرد ضجيج"},
+      {"id": "love-2-0", "emotion": "love", "mood": 2, "slot": 0, "ar": "في عينيك تنام حكايات الورد"},
+      {"id": "love-2-1", "emotion": "love", "mood": 2, "slot": 1, "ar": "ويفتح قلبي نافذة للربيع"},
+      {"id": "love-2-2", "emotion": "love", "mood": 2, "slot": 2, "ar": "كلما مر اسمك في خيالي"},
+      {"id": "love-3-0", "emotion": "love", "mood": 3, "slot": 0, "ar": "في آخر الليل أتذكر ضحكتك"},
+      {"id": "love-3-1", "emotion": "love", "mood": 3, "slot": 1, "ar": "وأبتسم للشاشة بلا سبب"},
+      {"id": "love-3-2", "emotion": "love", "mood": 3, "slot": 2, "ar": "كأن المسافة لا تعرفنا"},
+      {"id": "longing-0-0", "emotion": "longing", "mood": 0, "slot": 0, "ar": "أشتاق إلى حديث لم يكتمل"},
+      {"id": "longing-0-1", "emotion": "longing", "mood": 0, "slot": 1, "ar": "وإلى مقعد بقي فارغًا بجانبي"},
+      {"id": "longing-0-2", "emotion": "longing", "mood": 0, "slot": 2, "ar": "أترك للغد فرصة أن يجمعنا"},
+      {"id": "longing-1-0", "emotion": "longing", "mood": 1, "slot": 0, "ar": "بيننا مدن كثيرة"},
+      {"id": "longing-1-1", "emotion": "longing", "mood": 1, "slot": 1, "ar": "لكن اسمك قريب"},
+      {"id": "longing-1-2", "emotion": "longing", "mood": 1, "slot": 2, "ar": "أكثر مما تظن"},
+      {"id": "longing-2-0", "emotion": "longing", "mood": 2, "slot": 0, "ar": "تسافر رسائلي مع الغيم"},
+      {"id": "longing-2-1", "emotion": "longing", "mood": 2, "slot": 1, "ar": "وتعود محملة بصوتك"},
+      {"id": "longing-2-2", "emotion": "longing", "mood": 2, "slot": 2, "ar": "كأن الشوق طريق من نجوم"},
+      {"id": "longing-3-0", "emotion": "longing", "mood": 3, "slot": 0, "ar": "أفتح المحادثة ثم أغلقها"},
+      {"id": "longing-3-1", "emotion": "longing", "mood": 3, "slot": 1, "ar": "لا شيء جديد هنا"},
+      {"id": "longing-3-2", "emotion": "longing", "mood": 3, "slot": 2, "ar": "إلا أنني أفتقدك أكثر"},
+      {"id": "hope-0-0", "emotion": "hope", "mood": 0, "slot": 0, "ar": "هناك نافذة لم يغلقها التعب"},
+      {"id": "hope-0-1", "emotion": "hope", "mood": 0, "slot": 1, "ar": "يدخل منها ضوء صغير"},
+      {"id": "hope-0-2", "emotion": "hope", "mood": 0, "slot": 2, "ar": "ويقول لي إن الغد ممكن"},
+      {"id": "hope-1-0", "emotion": "hope", "mood": 1, "slot": 0, "ar": "خطوة أخرى"},
+      {"id": "hope-1-1", "emotion": "hope", "mood": 1, "slot": 1, "ar": "نفس أعمق"},
+      {"id": "hope-1-2", "emotion": "hope", "mood": 1, "slot": 2, "ar": "وبداية جديدة"},
+      {"id": "hope-2-0", "emotion": "hope", "mood": 2, "slot": 0, "ar": "تتعلم روحي لغة الصباح"},
+      {"id": "hope-2-1", "emotion": "hope", "mood": 2, "slot": 1, "ar": "وتجمع من الضوء جناحين"},
+      {"id": "hope-2-2", "emotion": "hope", "mood": 2, "slot": 2, "ar": "لتحلق فوق ما مضى"},
+      {"id": "hope-3-0", "emotion": "hope", "mood": 3, "slot": 0, "ar": "الساعة تتجاوز منتصف الليل"},
+      {"id": "hope-3-1", "emotion": "hope", "mood": 3, "slot": 1, "ar": "وأنا أكتب خطة صغيرة"},
+      {"id": "hope-3-2", "emotion": "hope", "mood": 3, "slot": 2, "ar": "لصباح يستحق المحاولة"},
+      {"id": "sad-0-0", "emotion": "sad", "mood": 0, "slot": 0, "ar": "لا أعرف كيف أشرح هذا الصمت"},
+      {"id": "sad-0-1", "emotion": "sad", "mood": 0, "slot": 1, "ar": "كل ما أعرفه أن قلبي متعب"},
+      {"id": "sad-0-2", "emotion": "sad", "mood": 0, "slot": 2, "ar": "وأنني أحتاج بعض الهدوء"},
+      {"id": "sad-1-0", "emotion": "sad", "mood": 1, "slot": 0, "ar": "ليس كل صمت راحة"},
+      {"id": "sad-1-1", "emotion": "sad", "mood": 1, "slot": 1, "ar": "ولا كل ابتسامة فرحًا"},
+      {"id": "sad-1-2", "emotion": "sad", "mood": 1, "slot": 2, "ar": "أحيانًا نحتاج وقتًا"},
+      {"id": "sad-2-0", "emotion": "sad", "mood": 2, "slot": 0, "ar": "على حافة المساء يجلس حزني"},
+      {"id": "sad-2-1", "emotion": "sad", "mood": 2, "slot": 1, "ar": "يعد النوافذ المضيئة"},
+      {"id": "sad-2-2", "emotion": "sad", "mood": 2, "slot": 2, "ar": "ثم يترك للريح سره"},
+      {"id": "sad-3-0", "emotion": "sad", "mood": 3, "slot": 0, "ar": "أطفئ الضوء ولا أنام"},
+      {"id": "sad-3-1", "emotion": "sad", "mood": 3, "slot": 1, "ar": "تعود أسئلة قديمة"},
+      {"id": "sad-3-2", "emotion": "sad", "mood": 3, "slot": 2, "ar": "وأتركها تمر دون جواب"},
+      {"id": "calm-0-0", "emotion": "calm", "mood": 0, "slot": 0, "ar": "أبطئ خطاي هذا المساء"},
+      {"id": "calm-0-1", "emotion": "calm", "mood": 0, "slot": 1, "ar": "وأترك الهواء يرتب أفكاري"},
+      {"id": "calm-0-2", "emotion": "calm", "mood": 0, "slot": 2, "ar": "لا شيء يطلب مني العجلة"},
+      {"id": "calm-1-0", "emotion": "calm", "mood": 1, "slot": 0, "ar": "هاتف صامت"},
+      {"id": "calm-1-1", "emotion": "calm", "mood": 1, "slot": 1, "ar": "كوب دافئ"},
+      {"id": "calm-1-2", "emotion": "calm", "mood": 1, "slot": 2, "ar": "وقليل من السلام"},
+      {"id": "calm-2-0", "emotion": "calm", "mood": 2, "slot": 0, "ar": "تغسل الريح غبار النهار"},
+      {"id": "calm-2-1", "emotion": "calm", "mood": 2, "slot": 1, "ar": "وتنام المدينة على كتف الغيم"},
+      {"id": "calm-2-2", "emotion": "calm", "mood": 2, "slot": 2, "ar": "وأجد في السكون مساحة لي"},
+      {"id": "calm-3-0", "emotion": "calm", "mood": 3, "slot": 0, "ar": "أغلق آخر إشعار"},
+      {"id": "calm-3-1", "emotion": "calm", "mood": 3, "slot": 1, "ar": "أفتح النافذة قليلا"},
+      {"id": "calm-3-2", "emotion": "calm", "mood": 3, "slot": 2, "ar": "وأسمع نفسي أخيرا"},
+      {"id": "strength-0-0", "emotion": "strength", "mood": 0, "slot": 0, "ar": "أتعلم الوقوف بعد كل عثرة"},
+      {"id": "strength-0-1", "emotion": "strength", "mood": 0, "slot": 1, "ar": "ولا أخجل من بداياتي الصغيرة"},
+      {"id": "strength-0-2", "emotion": "strength", "mood": 0, "slot": 2, "ar": "فالطريق يتسع لمن يحاول"},
+      {"id": "strength-1-0", "emotion": "strength", "mood": 1, "slot": 0, "ar": "أنا هنا"},
+      {"id": "strength-1-1", "emotion": "strength", "mood": 1, "slot": 1, "ar": "لم أنته بعد"},
+      {"id": "strength-1-2", "emotion": "strength", "mood": 1, "slot": 2, "ar": "وسأكمل بطريقتي"},
+      {"id": "strength-2-0", "emotion": "strength", "mood": 2, "slot": 0, "ar": "من شقوق الصخر يولد العشب"},
+      {"id": "strength-2-1", "emotion": "strength", "mood": 2, "slot": 1, "ar": "ومن تعب الأمس تنبت قوة"},
+      {"id": "strength-2-2", "emotion": "strength", "mood": 2, "slot": 2, "ar": "ترافقني إلى أول الطريق"},
+      {"id": "strength-3-0", "emotion": "strength", "mood": 3, "slot": 0, "ar": "أكتب لنفسي قبل النوم"},
+      {"id": "strength-3-1", "emotion": "strength", "mood": 3, "slot": 1, "ar": "لقد كان يوما صعبا"},
+      {"id": "strength-3-2", "emotion": "strength", "mood": 3, "slot": 2, "ar": "ومع ذلك وصلت إلى هنا"},
+      {"id": "confused-0-0", "emotion": "confused", "mood": 0, "slot": 0, "ar": "تتزاحم الأفكار في رأسي"},
+      {"id": "confused-0-1", "emotion": "confused", "mood": 0, "slot": 1, "ar": "ولا أعرف أي باب أفتح"},
+      {"id": "confused-0-2", "emotion": "confused", "mood": 0, "slot": 2, "ar": "فأمنح نفسي وقتًا للسؤال"},
+      {"id": "confused-1-0", "emotion": "confused", "mood": 1, "slot": 0, "ar": "أفكر كثيرا"},
+      {"id": "confused-1-1", "emotion": "confused", "mood": 1, "slot": 1, "ar": "أقول قليلا"},
+      {"id": "confused-1-2", "emotion": "confused", "mood": 1, "slot": 2, "ar": "وأنتظر وضوحا ما"},
+      {"id": "confused-2-0", "emotion": "confused", "mood": 2, "slot": 0, "ar": "تتشابك الطرق تحت ضوء القمر"},
+      {"id": "confused-2-1", "emotion": "confused", "mood": 2, "slot": 1, "ar": "ويسأل ظلي عن وجهته"},
+      {"id": "confused-2-2", "emotion": "confused", "mood": 2, "slot": 2, "ar": "فأصغي إلى صمت النجوم"},
+      {"id": "confused-3-0", "emotion": "confused", "mood": 3, "slot": 0, "ar": "الساعة الثانية بعد منتصف الليل"},
+      {"id": "confused-3-1", "emotion": "confused", "mood": 3, "slot": 1, "ar": "وكل سؤال يلد سؤالا"},
+      {"id": "confused-3-2", "emotion": "confused", "mood": 3, "slot": 2, "ar": "ولا أريد جوابا الآن"},
+      {"id": "friends-0-0", "emotion": "friends", "mood": 0, "slot": 0, "ar": "هناك أصدقاء يشبهون البيت"},
+      {"id": "friends-0-1", "emotion": "friends", "mood": 0, "slot": 1, "ar": "نعود إليهم بعد يوم طويل"},
+      {"id": "friends-0-2", "emotion": "friends", "mood": 0, "slot": 2, "ar": "فنجد أنفسنا كما نحن"},
+      {"id": "friends-1-0", "emotion": "friends", "mood": 1, "slot": 0, "ar": "ضحكة مشتركة"},
+      {"id": "friends-1-1", "emotion": "friends", "mood": 1, "slot": 1, "ar": "رسالة في وقتها"},
+      {"id": "friends-1-2", "emotion": "friends", "mood": 1, "slot": 2, "ar": "وهذا يكفي"},
+      {"id": "friends-2-0", "emotion": "friends", "mood": 2, "slot": 0, "ar": "في صحبتكم تتسع الطرق"},
+      {"id": "friends-2-1", "emotion": "friends", "mood": 2, "slot": 1, "ar": "ويصير للمساء ألف نافذة"},
+      {"id": "friends-2-2", "emotion": "friends", "mood": 2, "slot": 2, "ar": "وتزهر الأيام العادية"},
+      {"id": "friends-3-0", "emotion": "friends", "mood": 3, "slot": 0, "ar": "نرسل صورًا بلا مناسبة"},
+      {"id": "friends-3-1", "emotion": "friends", "mood": 3, "slot": 1, "ar": "ونضحك على نكتة قديمة"},
+      {"id": "friends-3-2", "emotion": "friends", "mood": 3, "slot": 2, "ar": "هكذا يبدو الأمان أحيانًا"}
+    ];
+
+    const EMOTIONS = [
+      {"id": "love", "ar": "حب", "icon": "♡"},
+      {"id": "longing", "ar": "اشتياق", "icon": "☾"},
+      {"id": "hope", "ar": "أمل", "icon": "✦"},
+      {"id": "sad", "ar": "حزن", "icon": "☁"},
+      {"id": "calm", "ar": "هدوء", "icon": "❀"},
+      {"id": "strength", "ar": "قوة", "icon": "⚡"},
+      {"id": "confused", "ar": "حيرة", "icon": "☁"},
+      {"id": "friends", "ar": "صداقة", "icon": "☻"}
+    ];
+
+    const MOODS = [
+      {"id": "soft", "ar": "رقيق"},
+      {"id": "cool", "ar": "قصير وبسيط"},
+      {"id": "poetic", "ar": "شاعري"},
+      {"id": "night", "ar": "حديث الليل"}
+    ];
+
+    const $ = id => document.getElementById(id);
+    let emotion = 'love', mood = 0, slot = 0, selected = [null, null, null], theme = 'lavender', mode = 'near', lastBlob = null, lastURL = null;
+
+    const themes = [
+      ['lavender', 'لافندر ✨', 'linear-gradient(135deg,#f5e7ff,#d9c8fa)'],
+      ['peach', 'غروب 🍑', 'linear-gradient(135deg,#ffe8d7,#ffbfd2)'],
+      ['pink', 'قلوب 💗', 'linear-gradient(135deg,#ffe8f2,#f5bad7)'],
+      ['night', 'ليل 🌙', 'linear-gradient(135deg,#3d365f,#171c39)'],
+      ['paperstyle', 'ورق ✿', 'linear-gradient(135deg,#fff7e8,#ead4ac)'],
+      ['minimal', 'بسيط', '#ffffff']
+    ];
+
+    function strip(s) {
+      return (s || '').replace(/[\u064B-\u065F\u0670]/g, '');
+    }
+
+    // 候補は単純な優先順: 同じ感情 → 同じスタイル、の順に並べ、あとはDATAの並び順のまま
+    function pool(i) {
+      return DATA
+        .filter(x => x.slot === i && !selected.some((y, j) => j !== i && y?.id === x.id))
+        .sort((a, b) =>
+          ((a.emotion === emotion ? 0 : 2) + (a.mood === mood ? 0 : 1)) -
+          ((b.emotion === emotion ? 0 : 2) + (b.mood === mood ? 0 : 1)));
+    }
+
+    function coherence() {
+      const complete = selected.every(Boolean);
+      const same = selected.every(x => x && x.emotion === emotion && x.mood === mood);
+      $('coherenceNote').textContent = !complete
+        ? 'أكمل الأسطر الثلاثة أولًا.'
+        : same
+          ? '♡ الأسطر من مجموعة واحدة للحفاظ على تسلسل المعنى. يمكنك تعديلها بحرية.'
+          : '✦ مزجت بين أساليب مختلفة. اقرأ الأسطر معًا وتأكد من انسجامها.';
+    }
+
+    function drawEmotions() {
+      const root = $('emotions');
+      root.replaceChildren();
+      EMOTIONS.forEach(e => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip' + (emotion === e.id ? ' on' : '');
+        const sp = document.createElement('span');
+        sp.className = 'emoji';
+        sp.textContent = e.icon;
+        const lbl = document.createElement('span');
+        lbl.textContent = e.ar;
+        b.append(sp, lbl);
+        b.onclick = () => { emotion = e.id; drawEmotions(); };
+        root.append(b);
+      });
+    }
+
+    function drawMoods() {
+      const root = $('moods');
+      root.replaceChildren();
+      MOODS.forEach((m, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip' + (mood === i ? ' on' : '');
+        b.textContent = m.ar;
+        b.onclick = () => { mood = i; drawMoods(); };
+        root.append(b);
+      });
+    }
+
+    function draft() {
+      selected = [0, 1, 2].map(i => DATA.find(x => x.emotion === emotion && x.mood === mood && x.slot === i));
+      slot = 0;
+      drawAll();
+      $('step2').scrollIntoView({behavior: 'smooth'});
+    }
+
+    function drawLines() {
+      const root = $('lines');
+      root.replaceChildren();
+      selected.forEach((x, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'line' + (slot === i ? ' active' : '');
+
+        const badge = document.createElement('span');
+        badge.className = 'line-badge';
+        badge.textContent = (i + 1);
+
+        const text = document.createElement('span');
+        text.className = 'line-text';
+        text.textContent = x?.ar || '...';
+
+        const editHint = document.createElement('span');
+        editHint.className = 'line-edit-hint';
+        editHint.textContent = slot === i ? '✎ قيد التعديل' : 'تغيير';
+
+        b.append(badge, text, editHint);
+        b.onclick = () => {
+          slot = i;
+          drawLines();
+          drawChoices();
+          $('custom').value = selected[i]?.custom ? selected[i].ar : '';
+        };
+        root.append(b);
+      });
+    }
+
+    function drawChoices() {
+      const root = $('choices');
+      root.replaceChildren();
+      let p = pool(slot);
+      if (mode === 'surprise') {
+        const alt = p.filter(x => x.emotion === emotion && x.mood !== mood);
+        p = alt.slice(0, 3).concat(p.filter(x => x.emotion === emotion && x.mood === mood).slice(0, 2));
+      } else {
+        p = p.filter(x => x.emotion === emotion && x.mood === mood).slice(0, 5);
+        if (p.length < 3) {
+          p = p.concat(pool(slot).filter(x => !p.some(y => y.id === x.id)).slice(0, 3 - p.length));
+        }
+      }
+      p.forEach(x => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'choice';
+
+        const spanText = document.createElement('span');
+        spanText.className = 'choice-text';
+        spanText.textContent = x.ar;
+
+        const sm = document.createElement('small');
+        sm.textContent = x.mood === mood ? '♡ ' + MOODS[x.mood].ar : '✦ ' + MOODS[x.mood].ar;
+
+        b.append(spanText, sm);
+        b.onclick = () => {
+          selected[slot] = DATA.find(y => y.id === x.id);
+          if (slot < 2) slot++;
+          drawAll();
+        };
+        root.append(b);
+      });
+    }
+
+    function drawThemes() {
+      const root = $('themes');
+      root.replaceChildren();
+      themes.forEach(([id, name, swatch]) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip' + (theme === id ? ' on' : '');
+        const dot = document.createElement('span');
+        dot.className = 'theme-dot';
+        dot.style.background = swatch;
+        const txt = document.createElement('span');
+        txt.textContent = name;
+        b.append(dot, txt);
+        b.onclick = () => {
+          theme = id;
+          drawThemes();
+          drawCard();
+        };
+        root.append(b);
+      });
+    }
+
+    function drawCard() {
+      const heading = $('cardHeading');
+      heading.textContent = $('cardTitle').value.trim();
+      heading.classList.toggle('is-hidden', !$('showTitle').checked || !heading.textContent);
+      const c = $('card');
+      c.className = 'paper ' + theme + ' ' + ($('ratio').value === 'story' ? 'story' : '') + ' ' + $('font').value;
+      const root = $('poem');
+      root.replaceChildren();
+      selected.forEach(x => {
+        const d = document.createElement('div');
+        d.textContent = $('diacritics').checked ? x?.ar || '…' : strip(x?.ar || '…');
+        root.append(d);
+      });
+      invalidate();
+    }
+
+    function drawAll() {
+      drawLines();
+      drawChoices();
+      coherence();
+      drawCard();
+    }
+
+    function invalidate() {
+      if (lastURL) URL.revokeObjectURL(lastURL);
+      lastURL = null;
+      lastBlob = null;
+      $('preview').classList.add('hidden');
+      $('downloads').classList.add('hidden');
+    }
+
+    function wrap(ctx, s, max) {
+      let arr = [], cur = '';
+      for (const w of s.split(/\s+/)) {
+        let n = cur ? cur + ' ' + w : w;
+        if (ctx.measureText(n).width > max && cur) {
+          arr.push(cur);
+          cur = w;
+        } else {
+          cur = n;
+        }
+      }
+      if (cur) arr.push(cur);
+      return arr;
+    }
+
+    async function makeImage() {
+      if (document.fonts && document.fonts.ready) {
+        try { await document.fonts.ready; } catch (e) {}
+      }
+      const story = $('ratio').value === 'story', W = 1080, H = story ? 1920 : 1350;
+      const c = document.createElement('canvas');
+      c.width = W;
+      c.height = H;
+      const g = c.getContext('2d');
+      const palettes = {
+        lavender: ['#f5e7ff', '#d9c8fa', '#4c3558', '#a98dc9'],
+        peach: ['#ffe8d7', '#ffbfd2', '#71415b', '#e8a0ae'],
+        pink: ['#ffe8f2', '#f5bad7', '#643b59', '#d98bb3'],
+        night: ['#3d365f', '#171c39', '#f8e6e9', '#d1b5dc'],
+        paperstyle: ['#fff7e8', '#ead4ac', '#65462c', '#b89a72'],
+        minimal: ['#fffdfb', '#fffdfb', '#36303a', '#bdb3b9']
+      };
+      const p = palettes[theme], grad = g.createLinearGradient(0, 0, W, H);
+      grad.addColorStop(0, p[0]);
+      grad.addColorStop(1, p[1]);
+      g.fillStyle = grad;
+      g.fillRect(0, 0, W, H);
+
+      g.strokeStyle = p[3];
+      g.lineWidth = 4;
+      g.strokeRect(55, 55, W - 110, H - 110);
+
+      g.fillStyle = p[2];
+      g.textAlign = 'center';
+      g.direction = 'rtl';
+      g.font = 'bold 54px "Amiri","Geeza Pro","Noto Naskh Arabic",serif';
+
+      const cardTitle = $('cardTitle').value.trim();
+      if ($('showTitle').checked && cardTitle) {
+        let titleSize = 54;
+        while (titleSize > 25) {
+          g.font = 'bold ' + titleSize + 'px "Amiri","Geeza Pro","Noto Naskh Arabic",serif';
+          if (g.measureText(cardTitle).width < W - 190) break;
+          titleSize -= 2;
+        }
+        g.fillText(cardTitle, W / 2, story ? 310 : 220);
+      }
+
+      const font = $('font').value === 'modern'
+        ? '"Cairo","Tajawal",Arial,"Geeza Pro",sans-serif'
+        : '"Amiri","Geeza Pro","Noto Naskh Arabic",serif';
+
+      let size = story ? 56 : 48, blocks = [];
+      while (size >= 32) {
+        g.font = size + 'px ' + font;
+        blocks = selected.map(x => wrap(g, $('diacritics').checked ? x?.ar || '…' : strip(x?.ar || '…'), W - 190));
+        if (blocks.reduce((n, a) => n + a.length * (size * 1.75) + size * 0.8, 0) < H * 0.56) break;
+        size -= 3;
+      }
+
+      const step = size * 1.75;
+      let total = blocks.reduce((n, a) => n + a.length * step + size * 0.8, 0), y = (H - total) / 2 + size;
+      g.font = size + 'px ' + font;
+      for (const lines of blocks) {
+        for (const line of lines) {
+          g.fillText(line, W / 2, y);
+          y += step;
+        }
+        y += size * 0.8;
+      }
+
+      g.font = 'bold 28px "Outfit",Arial,sans-serif';
+      g.fillText('✦ KALIMAT ✦', W / 2, H - 125);
+
+      const blob = await new Promise(r => c.toBlob(r, 'image/png'));
+      if (!blob) {
+        $('status').textContent = 'تعذر إنشاء الصورة';
+        return;
+      }
+      invalidate();
+      lastBlob = blob;
+      lastURL = URL.createObjectURL(blob);
+      $('preview').src = lastURL;
+      $('preview').classList.remove('hidden');
+      $('downloads').classList.remove('hidden');
+      $('status').textContent = 'الصورة جاهزة ♡ يمكنك حفظها أو مشاركتها.';
+    }
+
+    function download() {
+      if (!lastBlob) {
+        makeImage().then(() => { if (lastBlob) download(); });
+        return;
+      }
+      const a = document.createElement('a');
+      a.href = lastURL;
+      a.download = 'kalimat_v21_' + $('ratio').value + '.png';
+      document.body.append(a);
+      a.click();
+      a.remove();
+    }
+
+    async function shareImage() {
+      if (!lastBlob) await makeImage();
+      if (!lastBlob) return;
+      const f = new File([lastBlob], 'kalimat.png', {type: 'image/png'});
+      try {
+        if (navigator.canShare?.({files: [f]})) {
+          await navigator.share({files: [f], title: 'كلماتي'});
+          return;
+        }
+      } catch (e) {
+        if (e.name === 'AbortError') return;
+      }
+      download();
+      $('status').textContent = 'احفظ الصورة ثم شاركها من تطبيق الصور.';
+    }
+
+    async function copy() {
+      const s = selected.map(x => x?.ar || '').join('\n');
+      try {
+        await navigator.clipboard.writeText(s);
+      } catch (e) {
+        const t = document.createElement('textarea');
+        t.value = s;
+        document.body.append(t);
+        t.select();
+        document.execCommand('copy');
+        t.remove();
+      }
+      $('status').textContent = 'تم نسخ القصيدة ♡';
+    }
+
+    $('exportReview').onclick = async () => {
+      const e = EMOTIONS.find(x => x.id === emotion);
+      const review = [
+        'KALIMAT 2.1 | مراجعة لغوية',
+        'الشعور: ' + e.ar,
+        'الأسلوب: ' + MOODS[mood].ar,
+        '',
+        'القصيدة:',
+        ...selected.map((x, i) => (i + 1) + '. ' + (x?.ar || '')),
+        '',
+        'هل اللغة طبيعية؟ هل تتماسك الأسطر؟ هل هناك أخطاء إملائية أو نحوية؟',
+        'التعديلات المقترحة:'
+      ].join('\n');
+      try {
+        await navigator.clipboard.writeText(review);
+        $('status').textContent = 'تم نسخ نص المراجعة ♡';
+      } catch (err) {
+        const t = document.createElement('textarea');
+        t.value = review;
+        document.body.append(t);
+        t.select();
+        document.execCommand('copy');
+        t.remove();
+        $('status').textContent = 'تم نسخ نص المراجعة ♡';
+      }
+    };
+
+    $('create').onclick = draft;
+    $('reset').onclick = () => {
+      selected = [null, null, null];
+      slot = 0;
+      drawAll();
+      $('step1').scrollIntoView({behavior: 'smooth'});
+    };
+    $('near').onclick = () => { mode = 'near'; drawChoices(); };
+    $('surprise').onclick = () => { mode = 'surprise'; drawChoices(); };
+    $('apply').onclick = () => {
+      const v = $('custom').value.trim();
+      if (!v) {
+        $('status').textContent = 'اكتب سطرا أولا';
+        return;
+      }
+      selected[slot] = {ar: v, custom: true};
+      $('custom').value = '';
+      if (slot < 2) slot++;
+      drawAll();
+    };
+    $('next').onclick = () => { $('step3').scrollIntoView({behavior: 'smooth'}); };
+    $('cardTitle').addEventListener('input', drawCard);
+    $('showTitle').addEventListener('change', drawCard);
+    $('ratio').onchange = drawCard;
+    $('font').onchange = drawCard;
+    $('diacritics').onchange = drawCard;
+    $('imageBtn').onclick = makeImage;
+    $('save').onclick = download;
+    $('shareImage').onclick = shareImage;
+    $('copy').onclick = copy;
+    $('share').onclick = async () => {
+      try {
+        if (navigator.share) {
+          await navigator.share({text: selected.map(x => x?.ar || '').join('\n'), title: 'كلماتي'});
+        } else {
+          await copy();
+        }
+      } catch (e) {
+        if (e.name !== 'AbortError') await copy();
+      }
+    };
+
+    const reviewEnabled = new URLSearchParams(location.search).get('review') === '1' || location.hash === '#review';
+    $('reviewPanel').classList.toggle('hidden', !reviewEnabled);
+
+    drawEmotions();
+    drawMoods();
+    drawThemes();
+    draft();
+  </script>
+</body>
+</html>
